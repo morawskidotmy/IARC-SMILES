@@ -3,6 +3,7 @@
 1	Alcoholic beverages	none
 1	Aluminium production	none
 1	Areca nut	none
+1	Aristolochic acid, plants containing	313-67-7
 1	Auramine production	none
 1	Automotive gasoline (see also Gasoline engine exhaust, and Aviation gasoline)	none
 1	Betel quid with tobacco	none
@@ -51,6 +52,8 @@
 1	Radioiodines, including iodine-131	none
 1	Radionuclides, alpha-particle-emitting, internally deposited	none
 1	Radionuclides, beta-particle-emitting, internally deposited	none
+1	Radium-226 and its decay products	13982-63-3
+1	Radium-228 and its decay products	15262-20-1
 1	Rubber manufacturing industry	none
 1	Salted fish, Chinese-style	none
 1	Schistosoma haematobium (infection with)	none
@@ -71,6 +74,8 @@
 2A	Biomass fuel (primarily wood), indoor emissions from household combustion of	none
 2A	Bitumens, occupational exposure to oxidized bitumens and their emissions during roofing	64742-93-4
 2A	Carbon electrode manufacture	none
+2A	Cobalt metal with tungsten carbide	7440-48-4,
+12070-12-1
 2A	Creosotes	8001-58-9
 2A	Frying, emissions from high-temperature	none
 2A	Hairdresser or barber (occupational exposure as a)	none
@@ -99,6 +104,7 @@
 2B	Dry cleaning (occupational exposures in)	none
 2B	Engine exhaust, gasoline	none
 2B	Fuel oils, residual (heavy)	none
+2B	Fumonisin B1	116355-83-0
 2B	Goldenseal root powder	none
 2B	Human cytomegalovirus (HCMV)	none
 2B	Human immunodeficiency virus type 2 (infection with)	none
@@ -195,6 +201,7 @@
 3	Styrene-acrylonitrile copolymers	9003-54-7
 3	Styrene-butadiene copolymers	9003-55-8
 3	SV40 polyomavirus	none
+3	T2-Trichothecene	21259-20-1
 3	Tea	none
 3	Tetrakis(hydroxymethyl)phosphonium salts	none
 3	Vinyl chloride-vinyl acetate copolymers	9003-22-9

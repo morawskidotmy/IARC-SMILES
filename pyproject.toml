@@ -5,6 +5,7 @@ requires-python = ">=3.11"
 dependencies = [
     "selenium",
     "cleanmol @ git+https://github.com/nurtilekgalimov/cleanmol@6cc294682666bec3c9a0d465ad37fe6034d3ff6f",
+    "scikit-learn>=1.5",
 ]
 
 [tool.ruff]

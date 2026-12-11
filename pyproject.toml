@@ -2,7 +2,10 @@
 name = "iarc-smiles"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["selenium"]
+dependencies = [
+    "selenium",
+    "cleanmol @ git+https://github.com/nurtilekgalimov/cleanmol@6cc294682666bec3c9a0d465ad37fe6034d3ff6f",
+]
 
 [tool.ruff]
 line-length = 120

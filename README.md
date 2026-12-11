@@ -41,6 +41,21 @@ Entries are deduplicated by SMILES within each group and sorted alphabetically b
 
 The scraper supports incremental updates — existing `.smi` files are loaded first and only new agents are looked up.
 
+Every update is validated with [CleanMol](https://github.com/nurtilekgalimov/cleanmol): all SMILES must parse and no duplicate entries are allowed within a group file, so corrupted entries fail the build instead of silently degrading the data.
+
+## Citation
+
+If you use this dataset in your work, please cite it:
+
+```bibtex
+@misc{IARC-SMILES,
+  author = {morawskidotmy},
+  title  = {IARC-SMILES: IARC carcinogen classifications in SMILES format},
+  year   = {2026},
+  url    = {https://github.com/morawskidotmy/IARC-SMILES}
+}
+```
+
 ## Downstream
 
 This data feeds into [etoxpred-examples](https://github.com/morawskidotmy/etoxpred-examples) for toxicity prediction with eToxPred.
